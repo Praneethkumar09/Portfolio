@@ -1,13 +1,32 @@
-TALARI PRANEETH KUMAR — DEVELOPER PORTFOLIO (ENHANCED MOTION EDITION)
+Talari Praneeth Kumar | Developer Portfolio
 
-HOW TO VIEW
-1. Extract the ZIP archive.
-2. Open index.html in any modern web browser.
+Welcome to my personal developer portfolio!
 
-NEW VISUAL & CSS ANIMATIONS ADDED
-- Interactive Cursor Spotlight Cards: Every card dynamically tracks your mouse cursor with a soft cyan radial glow.
-- Subtle Moving Developer Grid & Aurora Orbs: Layered CSS grid backdrop with drifting ambient glows.
-- Animated Section Accent Bars: Section underlines smoothly draw in as you scroll into each section.
-- Glowing Vertical Education Timeline: Connected timeline line with pulsing/hover-reactive milestone nodes.
-- Animated Score Counters: Smooth count-up animation for your CGPA (8.05) and academic percentages (88.6%, 97.17%).
-- Hero Typewriter, Shimmer Name & Scroll Progress Bar: Complete modern motion suite with zero external dependencies.
+I am an aspiring Software Developer interested in Java Full Stack Development and Artificial Intelligence & Machine Learning.
+
+🌐 Live Portfolio
+https://praneethkumar09.github.io/Portfolio/
+
+💻 Technical Skills
+- Programming: Java, Python, SQL
+- Web Development: HTML, CSS, JavaScript, React.js
+- Backend: Spring Boot, REST APIs
+- Database: MySQL
+- AI/ML: Machine Learning, Deep Learning, NLP, Computer Vision
+
+🚀 Projects
+- Smart Campus Management System
+- AI Fake News Detection System
+
+🎓 Education
+B.Tech – Computer Science and Engineering (AI & ML)  
+Srinivasa Ramanujan Institute of Technology
+
+📜 Certifications
+- SAP Training
+- Google Cloud Career Launchpad – Cybersecurity Track
+
+📫 Connect With Me
+- GitHub: [Praneethkumar09](https://github.com/Praneethkumar09)
+- LinkedIn: [LinkedIn Profile](https://linkedin.com/in/talari-praneeth-kumar-808836377/)
+- Email: praneethkumartalari@gmail.com
