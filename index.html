@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#071225">
-<meta name="description" content="Talari Praneeth Kumar — Aspiring Software Developer & AI/ML Engineer. Explore full-stack and machine learning projects, skills, certifications, and achievements.">
+<meta name="description" content="Talari Praneeth Kumar — Aspiring Software Developer & AI/ML Engineer. Explore full-stack, machine learning, and generative AI projects, skills, certifications, and achievements.">
 <title>Talari Praneeth Kumar | Software Developer &amp; AI/ML Portfolio</title>
 <style>
 :root {
@@ -410,7 +410,8 @@ section { padding: 84px 0; position: relative; }
 .about-grid { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 18px; }
 .about-copy p { color: var(--muted); margin-top: 0; }
 .about-copy p:last-child { margin-bottom: 0; }
-.facts { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; align-content: start; }
+
+  .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 11px; align-content: start; }
 .fact {
   background: rgba(255, 255, 255, 0.025);
   border: 1px solid var(--line);
@@ -736,7 +737,7 @@ footer {
       <div class="about-grid">
         <div class="panel about-copy spotlight-card hover-lift reveal delay-1">
           <p>I am a final-year B.Tech undergraduate in Computer Science and Engineering (Artificial Intelligence &amp; Machine Learning) at Srinivasa Ramanujan Institute of Technology with a CGPA of <strong class="counter" data-target="8.05" data-decimals="2">8.05</strong>. I have built a strong foundation in software engineering, backend architecture, database design, and applied machine learning.</p>
-          <p>My hands-on development work spans full-stack platforms like the Smart Campus Management System and Food Delivery Web Application, alongside intelligent NLP and analytics tools such as the AI-Based Fake News Detection System and AI Resume Analyzer.</p>
+          <p>My hands-on development work includes the Smart Campus Management System, DocuPulse document Q&amp;A application using retrieval-augmented generation (RAG), the AI-Based Fake News Detection System, and the AI Resume Analyzer.</p>
           <p>I enjoy solving complex engineering challenges, collaborating in fast-paced teams, and shipping clean, maintainable code. I am actively seeking Software Development Engineer (SDE), Full-Stack Developer, and AI/ML Engineer opportunities.</p>
         </div>
         <div class="panel facts spotlight-card hover-lift reveal delay-2">
@@ -774,7 +775,7 @@ footer {
         </div>
         <div class="panel skill-card spotlight-card hover-lift reveal delay-1">
           <h3>AI &amp; Machine Learning</h3>
-          <div class="tags"><span class="tag">NLP</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">TF-IDF</span><span class="tag">Streamlit</span></div>
+          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">NLP</span><span class="tag">RAG</span><span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">Scikit-learn</span><span class="tag">Pandas</span><span class="tag">TF-IDF</span><span class="tag">Streamlit</span><span class="tag">Google Gemini API</span></div>
         </div>
         <div class="panel skill-card spotlight-card hover-lift reveal delay-2">
           <h3>Database &amp; Tools</h3>
@@ -794,7 +795,7 @@ footer {
         <div class="eyebrow">Featured Work</div>
         <h2>Projects</h2>
         <div class="section-line"></div>
-        <p>Full-stack software systems and applied machine learning applications with source code repositories.</p>
+        <p>Selected projects spanning full-stack development, machine learning, and retrieval-augmented generation (RAG).</p>
       </div>
       <div class="project-grid">
 
@@ -875,70 +876,35 @@ footer {
 
         <article class="panel project spotlight-card hover-lift reveal delay-2">
           <div class="project-top">
-            <div class="project-icon" aria-hidden="true">🍽️</div>
-            <span class="status">Web Application</span>
+            <div class="project-icon" aria-hidden="true">📚</div>
+            <span class="status">Generative AI &amp; RAG</span>
           </div>
-          <h3>Prinx Food Delivery</h3>
-          <p>Interactive online food ordering and delivery web application enabling users to browse menus, customize carts, and place orders seamlessly.</p>
+          <h3>DocuPulse — Intelligent Document Q&amp;A</h3>
+          <p>AI-powered document question-answering application that retrieves relevant information from uploaded documents and generates context-grounded responses.</p>
           <ul>
-            <li>Developed dynamic menu browsing, category filtering, and real-time cart management features.</li>
-            <li>Designed a responsive, mobile-friendly user interface focused on smooth checkout navigation.</li>
-            <li>Structured modular components for maintainable front-end state and order handling.</li>
+            <li>Built document ingestion and semantic chunking for processing uploaded PDF and text files.</li>
+            <li>Implemented FAISS vector indexing and similarity search to retrieve relevant document context.</li>
+            <li>Integrated the Google Gemini API to generate answers grounded in retrieved content.</li>
           </ul>
           <div class="tags">
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">Web Development</span>
+            <span class="tag">Python</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">RAG</span>
+            <span class="tag">LangChain</span>
+            <span class="tag">FAISS</span>
+            <span class="tag">Google Gemini API</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Praneethkumar09/prinx-food-delivery" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
+            <a href="https://docupulse-praneeth.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+            <a href="https://github.com/Praneethkumar09/Intelligent-Document-QA-RAG" target="_blank" rel="noopener noreferrer">GitHub Repository ↗</a>
           </div>
         </article>
-
-        <article class="panel project spotlight-card hover-lift reveal delay-1">
-  <div class="project-top">
-    <div class="project-icon" aria-hidden="true">📚</div>
-    <span class="status">Generative AI &amp; RAG</span>
-  </div>
-
-  <h3>DocuPulse — Intelligent Document Q&amp;A</h3>
-
-  <p>
-    AI-powered document question-answering application that retrieves
-    relevant information from uploaded documents and generates
-    context-grounded responses.
-  </p>
-
-  <ul>
-    <li>Built document ingestion and semantic chunking for processing uploaded PDF and text files.</li>
-    <li>Implemented FAISS vector indexing and similarity search to retrieve relevant document context.</li>
-    <li>Integrated the Google Gemini API to generate answers grounded in retrieved content.</li>
-  </ul>
-
-  <div class="tags">
-    <span class="tag">Python</span>
-    <span class="tag">Streamlit</span>
-    <span class="tag">RAG</span>
-    <span class="tag">LangChain</span>
-    <span class="tag">FAISS</span>
-    <span class="tag">Google Gemini API</span>
-  </div>
-
-  <div class="project-links">
-    <a href="https://docupulse-praneeth.streamlit.app/"
-       target="_blank"
-       rel="noopener noreferrer">
-       Live Demo ↗
-    </a>
-  </div>
-</article>
 
       </div>
     </div>
   </section>
 
-  <section id="education">
+    <section id="education">
     <div class="wrap">
       <div class="section-head reveal">
         <div class="eyebrow">Academic Background</div>
